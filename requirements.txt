@@ -1,0 +1,5 @@
+mss==10.2.0
+numpy==2.4.4
+opencv_python==4.13.0.92
+pygame==2.6.1
+ultralytics==8.4.38
