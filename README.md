@@ -66,10 +66,6 @@ python missile_alert.py
 
 在终端窗口按 `Ctrl+C` 正常退出。
 
-### 5.模型文件下载
-由于 GitHub 文件大小限制，请从以下地址下载模型并解压后放入程序目录：
-- yolo11n.pt / yolo11s.pt / yolo11m.pt 下载：[蓝奏云](https://wwbgw.lanzouv.com/b01bjdly5g) 提取码: asse
-
 ------
 
 ## ⚙️ 配置说明
